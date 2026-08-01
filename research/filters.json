@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "recency": {
+    "maxAgeDays": 28,
+    "label": "Last 4 weeks",
+    "notes": "Frydberg uses 30 days. We use 28 (4 weeks). Reject formats older than this unless re-validated trending."
+  },
+  "validation": {
+    "minViews": 100000,
+    "minViewsNote": "100k+ views = real validation. Likes alone are not enough.",
+    "mustBeSlideshow": true,
+    "easyToRecreate": true,
+    "repeatableFormat": true,
+    "repeatableFormatNote": "Same structure used by multiple creators = system, not one-hit wonder"
+  },
+  "tiktok": {
+    "searchTabOrder": ["Photo", "Videos", "Top"],
+    "preferredTab": "Photo",
+    "sortPreference": ["Most recent", "Most liked"],
+    "sortNote": "Most recent first to enforce 4-week window; Most liked for validation when logged in"
+  },
+  "pinterest": {
+    "preferPortrait": true,
+    "minContrast": "high",
+    "avoidExistingText": true
+  },
+  "intakeStatuses": ["candidate", "validated", "rejected", "downloaded", "hooks_extracted"]
+}

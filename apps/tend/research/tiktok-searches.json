@@ -1,0 +1,22 @@
+{
+  "app": "tend",
+  "recencyDays": 28,
+  "sortOrder": ["Most recent", "Most liked"],
+  "tiktokTab": "Photo",
+  "queries": [
+    "relationship advice slideshow",
+    "dating app fatigue",
+    "couples check in routine",
+    "self love before relationship",
+    "healthy relationship habits",
+    "relationship communication tips slideshow"
+  ],
+  "pinterestQueries": [
+    "couple morning coffee aesthetic",
+    "soft rose minimal portrait",
+    "relationship self care",
+    "warm cream lifestyle",
+    "quiet connection mood"
+  ],
+  "hashtagsToWatch": ["#relationshipadvice", "#slideshow", "#dating", "#couplestok"]
+}

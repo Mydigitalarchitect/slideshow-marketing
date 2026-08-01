@@ -1,0 +1,35 @@
+[
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [
+      { "text": "That restaurant in London", "size": 88, "weight": "bold", "y": 860 },
+      { "text": "I saved it six months ago", "size": 64, "weight": "normal", "y": 970 }
+    ]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [
+      { "text": "My camera roll is a graveyard", "size": 72, "weight": "bold", "y": 880 },
+      { "text": "of things I'll never find", "size": 64, "weight": "normal", "y": 970 }
+    ]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [{ "text": "Capture. Don't tag. Don't name.", "size": 64, "weight": "bold", "y": 900 }]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [{ "text": "Ask in plain English later.", "size": 72, "weight": "bold", "y": 900 }]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [{ "text": "Screenshots. Photos. Receipts.", "size": 68, "weight": "bold", "y": 900 }]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [
+      { "text": "Sleek — visual memory", "size": 80, "weight": "bold", "y": 860 },
+      { "text": "Search Sleek on the App Store", "size": 52, "weight": "normal", "y": 960 }
+    ]
+  }
+]

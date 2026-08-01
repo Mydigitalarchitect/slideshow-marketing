@@ -1,0 +1,104 @@
+{
+  "apps": {
+    "taskist": {
+      "folder": "taskist",
+      "category": "productivity",
+      "uploadPostProfile": "taskist",
+      "app": {
+        "name": "Taskist",
+        "description": "Anti-to-do capture inbox. Drop thoughts, share from other apps, ask to find them later.",
+        "audience": "People overwhelmed by task apps who need an inbox, not another list",
+        "problem": "Task managers add friction before you can think",
+        "appStoreUrl": ""
+      },
+      "pinterestQueries": [
+        "minimal desk aesthetic",
+        "productivity moody portrait",
+        "clean workspace dark",
+        "phone notes aesthetic",
+        "calm morning routine"
+      ],
+      "hookAngle": "anti to-do list / brain dump / capture inbox"
+    },
+    "tend": {
+      "folder": "tend",
+      "category": "relationship",
+      "uploadPostProfile": "tend",
+      "app": {
+        "name": "Tend",
+        "description": "Daily relationship practice — solo check-ins first, gentle connection when you're ready.",
+        "audience": "Singles preparing for love and couples who want maintenance, not matching apps",
+        "problem": "Dating apps optimize novelty; couples apps overwhelm with scores and streak anxiety",
+        "appStoreUrl": ""
+      },
+      "pinterestQueries": [
+        "couple morning coffee aesthetic",
+        "soft rose minimal portrait",
+        "relationship self care",
+        "warm cream lifestyle",
+        "quiet connection mood"
+      ],
+      "hookAngle": "relationship practice / show up daily / not another swipe app"
+    },
+    "tone-finder": {
+      "folder": "tone-finder",
+      "category": "music",
+      "uploadPostProfile": "tone_finder",
+      "app": {
+        "name": "Tone Finder",
+        "description": "Daily singing practice with gentle pitch feedback. What note am I singing?",
+        "audience": "People who think they can't sing and want confidence without jargon",
+        "problem": "Traditional tuners feel technical and punishing for beginners",
+        "appStoreUrl": "https://tonefinder.app"
+      },
+      "pinterestQueries": [
+        "singing practice aesthetic",
+        "soft cyan minimal portrait",
+        "music confidence lifestyle",
+        "microphone cozy room",
+        "beginner singer vibe"
+      ],
+      "hookAngle": "can't sing / daily practice / gentle feedback not grades"
+    },
+    "sleek": {
+      "folder": "sleek",
+      "category": "lifestyle",
+      "uploadPostProfile": "sleek",
+      "app": {
+        "name": "Sleek",
+        "description": "Private visual memory app. Capture screenshots and photos — find them later in plain English.",
+        "audience": "People who save inspiration, receipts, and references but never find them again",
+        "problem": "Camera rolls and screenshots become unsearchable graveyards",
+        "appStoreUrl": ""
+      },
+      "pinterestQueries": [
+        "aesthetic screenshot mood",
+        "visual diary minimal",
+        "restaurant interior moody",
+        "inspiration save aesthetic",
+        "clean gallery portrait"
+      ],
+      "hookAngle": "screenshot graveyard / find by describing / zero tagging"
+    },
+    "innerplay": {
+      "folder": "my-app",
+      "category": "wellness",
+      "uploadPostProfile": "innerplay",
+      "app": {
+        "name": "InnerPlay",
+        "description": "Wellness journaling, mood tracking, and guided audio for daily self-reflection.",
+        "audience": "Adults 25–45 building consistency in mindfulness and emotional awareness",
+        "problem": "Wellness habits fade without structure, streaks, and gentle prompts",
+        "appStoreUrl": ""
+      },
+      "pinterestQueries": [
+        "wellness journal aesthetic",
+        "mindfulness morning light",
+        "gratitude cozy portrait",
+        "self reflection minimal",
+        "calm meditation mood"
+      ],
+      "hookAngle": "daily reflection / mood patterns / show up for yourself"
+    }
+  }
+}

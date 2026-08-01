@@ -1,0 +1,22 @@
+{
+  "app": "tone-finder",
+  "recencyDays": 28,
+  "sortOrder": ["Most recent", "Most liked"],
+  "tiktokTab": "Photo",
+  "queries": [
+    "learn to sing tips slideshow",
+    "singing practice routine",
+    "beginner singer advice",
+    "can't sing help",
+    "vocal practice daily",
+    "singing confidence tips"
+  ],
+  "pinterestQueries": [
+    "singing practice aesthetic",
+    "soft cyan minimal portrait",
+    "music confidence lifestyle",
+    "microphone cozy room",
+    "beginner singer vibe"
+  ],
+  "hashtagsToWatch": ["#singing", "#slideshow", "#learntosing", "#beginnersinger"]
+}

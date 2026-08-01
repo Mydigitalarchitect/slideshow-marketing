@@ -1,0 +1,46 @@
+{
+  "app": {
+    "name": "Sleek",
+    "description": "Private visual memory app. Capture screenshots and photos — find them later in plain English.",
+    "audience": "People who save inspiration, receipts, and references but never find them again",
+    "problem": "Camera rolls and screenshots become unsearchable graveyards",
+    "appStoreUrl": "",
+    "category": "lifestyle",
+    "isMobileApp": true
+  },
+  "production": {
+    "imageSource": "pinterest",
+    "slidesConfig": "apps/sleek/slides-config.json",
+    "outputSubdir": "output",
+    "overlayOpacity": 0.52,
+    "pinterestQueries": [
+      "aesthetic screenshot mood",
+      "visual diary minimal",
+      "restaurant interior moody",
+      "inspiration save aesthetic",
+      "clean gallery portrait"
+    ]
+  },
+  "uploadPost": {
+    "apiKey": "YOUR_UPLOAD_POST_API_KEY",
+    "profile": "sleek",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "tiktokPublishMode": "draft"
+  },
+  "revenuecat": {
+    "enabled": false,
+    "v2SecretKey": "",
+    "projectId": ""
+  },
+  "posting": {
+    "schedule": [
+      "07:30",
+      "16:30",
+      "21:00"
+    ]
+  },
+  "repoFolder": "sleek"
+}

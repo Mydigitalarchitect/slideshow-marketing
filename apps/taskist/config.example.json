@@ -1,0 +1,46 @@
+{
+  "app": {
+    "name": "Taskist",
+    "description": "Anti-to-do capture inbox. Drop thoughts, share from other apps, ask to find them later.",
+    "audience": "People overwhelmed by task apps who need an inbox, not another list",
+    "problem": "Task managers add friction before you can think",
+    "appStoreUrl": "",
+    "category": "productivity",
+    "isMobileApp": true
+  },
+  "production": {
+    "imageSource": "pinterest",
+    "slidesConfig": "apps/taskist/slides-config.json",
+    "outputSubdir": "output",
+    "overlayOpacity": 0.52,
+    "pinterestQueries": [
+      "minimal desk aesthetic",
+      "productivity moody portrait",
+      "clean workspace dark",
+      "phone notes aesthetic",
+      "calm morning routine"
+    ]
+  },
+  "uploadPost": {
+    "apiKey": "YOUR_UPLOAD_POST_API_KEY",
+    "profile": "taskist",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "tiktokPublishMode": "draft"
+  },
+  "revenuecat": {
+    "enabled": false,
+    "v2SecretKey": "",
+    "projectId": ""
+  },
+  "posting": {
+    "schedule": [
+      "07:30",
+      "16:30",
+      "21:00"
+    ]
+  },
+  "repoFolder": "taskist"
+}

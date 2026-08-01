@@ -1,0 +1,35 @@
+[
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [
+      { "text": "I kept starting journals", "size": 88, "weight": "bold", "y": 860 },
+      { "text": "and quitting by Wednesday", "size": 72, "weight": "normal", "y": 970 }
+    ]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [
+      { "text": "Wellness apps felt like homework", "size": 68, "weight": "bold", "y": 880 },
+      { "text": "I needed a gentle daily nudge", "size": 64, "weight": "normal", "y": 970 }
+    ]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [{ "text": "Two minutes. Mood. One prompt.", "size": 68, "weight": "bold", "y": 900 }]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [{ "text": "Track patterns, not perfection.", "size": 64, "weight": "bold", "y": 900 }]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [{ "text": "Gratitude. Audio. Streak.", "size": 72, "weight": "bold", "y": 900 }]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [
+      { "text": "InnerPlay", "size": 80, "weight": "bold", "y": 860 },
+      { "text": "Search InnerPlay on the App Store", "size": 48, "weight": "normal", "y": 960 }
+    ]
+  }
+]

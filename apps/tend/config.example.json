@@ -1,0 +1,46 @@
+{
+  "app": {
+    "name": "Tend",
+    "description": "Daily relationship practice — solo check-ins first, gentle connection when you're ready.",
+    "audience": "Singles preparing for love and couples who want maintenance, not matching apps",
+    "problem": "Dating apps optimize novelty; couples apps overwhelm with scores and streak anxiety",
+    "appStoreUrl": "",
+    "category": "relationship",
+    "isMobileApp": true
+  },
+  "production": {
+    "imageSource": "pinterest",
+    "slidesConfig": "apps/tend/slides-config.json",
+    "outputSubdir": "output",
+    "overlayOpacity": 0.52,
+    "pinterestQueries": [
+      "couple morning coffee aesthetic",
+      "soft rose minimal portrait",
+      "relationship self care",
+      "warm cream lifestyle",
+      "quiet connection mood"
+    ]
+  },
+  "uploadPost": {
+    "apiKey": "YOUR_UPLOAD_POST_API_KEY",
+    "profile": "tend",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "tiktokPublishMode": "draft"
+  },
+  "revenuecat": {
+    "enabled": false,
+    "v2SecretKey": "",
+    "projectId": ""
+  },
+  "posting": {
+    "schedule": [
+      "07:30",
+      "16:30",
+      "21:00"
+    ]
+  },
+  "repoFolder": "tend"
+}

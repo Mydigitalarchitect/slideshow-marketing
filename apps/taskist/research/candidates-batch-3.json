@@ -1,0 +1,56 @@
+[
+  {
+    "href": "https://www.tiktok.com/@thealiciajai/photo/7664491772281720084",
+    "text": "534",
+    "query": "ADHD productivity tips slideshow",
+    "postedAt": "1w ago",
+    "hookText": "The best ADHD advice I ever got: stop chasing routines, start building systems.",
+    "status": "candidate",
+    "rejectReason": "recent; under 100k views (534 likes)"
+  },
+  {
+    "href": "https://www.tiktok.com/@speakadhd/photo/7659415801933434144",
+    "text": "22",
+    "query": "ADHD productivity tips slideshow",
+    "postedAt": "7-6",
+    "hookText": "make boring tasks feel more doable",
+    "status": "candidate",
+    "rejectReason": "recent; under view threshold (22 likes)"
+  },
+  {
+    "href": "https://www.tiktok.com/@bloomlyio/photo/7657615675908754721",
+    "text": "40",
+    "query": "ADHD productivity tips slideshow",
+    "postedAt": "7-1",
+    "hookText": "Bloomly helps you organize your tasks, thoughts, and life in one place.",
+    "status": "candidate",
+    "rejectReason": "recent competitor; low engagement"
+  },
+  {
+    "href": "https://www.tiktok.com/@selfelevatex/photo/7663227031252978976",
+    "text": "73",
+    "query": "anti to do list",
+    "postedAt": "7-16",
+    "hookText": "THE ANTI-TO DO LIST is just a little reminder that because it’s a new season doesn’t mean you HAVE to start adding new things",
+    "status": "candidate",
+    "rejectReason": "recent; under view threshold"
+  },
+  {
+    "href": "https://www.tiktok.com/@happythoughts1510/photo/7664110846183836936",
+    "text": "14",
+    "query": "anti to do list",
+    "postedAt": "7-19",
+    "hookText": "Part 2 ~ Which one are you crossing off first?",
+    "status": "candidate",
+    "rejectReason": "recent; under view threshold"
+  },
+  {
+    "href": "https://www.tiktok.com/@thcowboyproject/photo/7652781584021540128",
+    "text": "52.9K",
+    "query": "anti to do list",
+    "postedAt": "6-18",
+    "hookText": "join the Naze movement and say goodbye to distractions",
+    "status": "rejected",
+    "rejectReason": "older than 28d (~40d)"
+  }
+]

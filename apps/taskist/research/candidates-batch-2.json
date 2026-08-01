@@ -1,0 +1,56 @@
+[
+  {
+    "href": "https://www.tiktok.com/@corpseprize/photo/7665009669219405078",
+    "text": "777",
+    "query": "to do list alternative",
+    "postedAt": "5d ago",
+    "hookText": "I realised my to-do list was making my life feel harder, not more productive.",
+    "status": "candidate",
+    "rejectReason": "recent but under view threshold (777 likes; views unknown)"
+  },
+  {
+    "href": "https://www.tiktok.com/@corpseprize/photo/7664575800129162518",
+    "text": "380",
+    "query": "to do list alternative",
+    "postedAt": "1w ago",
+    "hookText": "Download our free life admin guide today link in bio.",
+    "status": "candidate",
+    "rejectReason": "recent but under view threshold"
+  },
+  {
+    "href": "https://www.tiktok.com/@theappshelf/photo/7665688608975719711",
+    "text": "377",
+    "query": "brain dump app",
+    "postedAt": "4d ago",
+    "hookText": "so I built something else #journaling #adhd #overthinker #voicenotes #brainddump",
+    "status": "candidate",
+    "rejectReason": "recent but under view threshold (377 likes)"
+  },
+  {
+    "href": "https://www.tiktok.com/@thelorado1/photo/7662799633948609805",
+    "text": "2",
+    "query": "brain dump app",
+    "postedAt": "7-15",
+    "hookText": "Too much in your head and no clue what to do first?",
+    "status": "candidate",
+    "rejectReason": "recent but under view threshold (2 likes)"
+  },
+  {
+    "href": "https://www.tiktok.com/@thedoneclub/photo/7616349503813061910",
+    "text": "635",
+    "query": "to do list alternative",
+    "postedAt": "3-12",
+    "hookText": "the anti-to-do list for people who never finish their lists",
+    "status": "rejected",
+    "rejectReason": "older than 28d"
+  },
+  {
+    "href": "https://www.tiktok.com/@kaitlyn6251/photo/7649509035930029334",
+    "text": "89",
+    "query": "to do list alternative",
+    "postedAt": "6-9",
+    "hookText": "continuous to-do list journal method for busy mum",
+    "status": "rejected",
+    "rejectReason": "older than 28d"
+  }
+]

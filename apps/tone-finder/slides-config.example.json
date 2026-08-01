@@ -1,0 +1,35 @@
+[
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [
+      { "text": "I thought I couldn't sing", "size": 88, "weight": "bold", "y": 860 },
+      { "text": "until I tried five minutes a day", "size": 64, "weight": "normal", "y": 970 }
+    ]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [
+      { "text": "Every tuner felt like a test", "size": 72, "weight": "bold", "y": 880 },
+      { "text": "I just wanted gentle feedback", "size": 64, "weight": "normal", "y": 970 }
+    ]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [{ "text": "Sing on Ah. Hold. Try again.", "size": 68, "weight": "bold", "y": 900 }]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [{ "text": "A little higher. That's it.", "size": 72, "weight": "bold", "y": 900 }]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [{ "text": "Streak builds confidence.", "size": 72, "weight": "bold", "y": 900 }]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [
+      { "text": "Tone Finder", "size": 80, "weight": "bold", "y": 860 },
+      { "text": "Search Tone Finder on the App Store", "size": 48, "weight": "normal", "y": 960 }
+    ]
+  }
+]

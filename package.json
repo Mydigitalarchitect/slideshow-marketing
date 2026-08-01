@@ -1,0 +1,25 @@
+{
+  "name": "innerplay-slideshow-marketing",
+  "private": true,
+  "type": "module",
+  "description": "Hybrid TikTok slideshow pipeline: Pinterest + canvas production, Upload-Post distribution + analytics",
+  "scripts": {
+    "init": "node scripts/init-app.js",
+    "bootstrap": "node scripts/bootstrap-apps.js --update",
+    "research-urls": "node scripts/research-urls.js",
+    "import-candidates": "node scripts/import-candidates.js",
+    "validate-formats": "node scripts/validate-formats.js",
+    "log-format": "node scripts/log-format.js",
+    "research-report": "node scripts/research-report.js",
+    "slides": "node scripts/generate-slides.js",
+    "post": "node scripts/post-to-platforms.js",
+    "analytics": "node scripts/check-analytics.js",
+    "report": "node scripts/daily-report.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.67"
+  }
+}

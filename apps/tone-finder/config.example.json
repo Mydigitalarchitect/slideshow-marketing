@@ -1,0 +1,46 @@
+{
+  "app": {
+    "name": "Tone Finder",
+    "description": "Daily singing practice with gentle pitch feedback. What note am I singing?",
+    "audience": "People who think they can't sing and want confidence without jargon",
+    "problem": "Traditional tuners feel technical and punishing for beginners",
+    "appStoreUrl": "https://tonefinder.app",
+    "category": "music",
+    "isMobileApp": true
+  },
+  "production": {
+    "imageSource": "pinterest",
+    "slidesConfig": "apps/tone-finder/slides-config.json",
+    "outputSubdir": "output",
+    "overlayOpacity": 0.52,
+    "pinterestQueries": [
+      "singing practice aesthetic",
+      "soft cyan minimal portrait",
+      "music confidence lifestyle",
+      "microphone cozy room",
+      "beginner singer vibe"
+    ]
+  },
+  "uploadPost": {
+    "apiKey": "YOUR_UPLOAD_POST_API_KEY",
+    "profile": "tone_finder",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "tiktokPublishMode": "draft"
+  },
+  "revenuecat": {
+    "enabled": false,
+    "v2SecretKey": "",
+    "projectId": ""
+  },
+  "posting": {
+    "schedule": [
+      "07:30",
+      "16:30",
+      "21:00"
+    ]
+  },
+  "repoFolder": "tone-finder"
+}

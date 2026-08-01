@@ -1,0 +1,35 @@
+[
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [
+      { "text": "Dating apps tired me out", "size": 88, "weight": "bold", "y": 860 },
+      { "text": "so I tried something else", "size": 72, "weight": "normal", "y": 970 }
+    ]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [
+      { "text": "I didn't need another match", "size": 72, "weight": "bold", "y": 880 },
+      { "text": "I needed to show up better", "size": 64, "weight": "normal", "y": 970 }
+    ]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [{ "text": "Five minutes. Solo first.", "size": 72, "weight": "bold", "y": 900 }]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [{ "text": "How did I show up today?", "size": 68, "weight": "bold", "y": 900 }]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [{ "text": "Partner comes later. Not day one.", "size": 64, "weight": "bold", "y": 900 }]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [
+      { "text": "Tend — relationship practice", "size": 80, "weight": "bold", "y": 860 },
+      { "text": "Search Tend on the App Store", "size": 52, "weight": "normal", "y": 960 }
+    ]
+  }
+]

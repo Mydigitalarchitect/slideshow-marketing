@@ -1,0 +1,21 @@
+{
+  "description": "Append one object per line to formats.jsonl when logging TikTok candidates",
+  "fields": {
+    "discoveredAt": "YYYY-MM-DD",
+    "app": "taskist | tend | ...",
+    "query": "search term used",
+    "url": "full TikTok video URL",
+    "likesVisible": "number from grid if shown",
+    "viewsVisible": "number from detail page — required for validation",
+    "postedAt": "ISO date — required for 28-day filter",
+    "isSlideshow": true,
+    "hookText": "slide 1 text if visible",
+    "status": "candidate | validated | rejected | downloaded | hooks_extracted",
+    "rejectReason": "too old | low views | not slideshow | etc",
+    "downloadDir": "apps/<app>/research/downloads/..."
+  },
+  "validation": {
+    "maxAgeDays": 28,
+    "minViews": 100000
+  }
+}

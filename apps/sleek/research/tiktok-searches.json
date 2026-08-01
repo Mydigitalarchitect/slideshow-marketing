@@ -1,0 +1,22 @@
+{
+  "app": "sleek",
+  "recencyDays": 28,
+  "sortOrder": ["Most recent", "Most liked"],
+  "tiktokTab": "Photo",
+  "queries": [
+    "screenshot organization tips",
+    "camera roll organized",
+    "save inspiration app",
+    "visual bookmark app",
+    "find old photos tip",
+    "second brain screenshots"
+  ],
+  "pinterestQueries": [
+    "aesthetic screenshot mood",
+    "visual diary minimal",
+    "restaurant interior moody",
+    "inspiration save aesthetic",
+    "clean gallery portrait"
+  ],
+  "hashtagsToWatch": ["#organization", "#slideshow", "#productivity", "#aesthetic"]
+}

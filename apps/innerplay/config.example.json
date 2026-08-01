@@ -1,0 +1,46 @@
+{
+  "app": {
+    "name": "InnerPlay",
+    "description": "Wellness journaling, mood tracking, and guided audio for daily self-reflection.",
+    "audience": "Adults 25–45 building consistency in mindfulness and emotional awareness",
+    "problem": "Wellness habits fade without structure, streaks, and gentle prompts",
+    "appStoreUrl": "",
+    "category": "wellness",
+    "isMobileApp": true
+  },
+  "production": {
+    "imageSource": "pinterest",
+    "slidesConfig": "apps/innerplay/slides-config.json",
+    "outputSubdir": "output",
+    "overlayOpacity": 0.52,
+    "pinterestQueries": [
+      "wellness journal aesthetic",
+      "mindfulness morning light",
+      "gratitude cozy portrait",
+      "self reflection minimal",
+      "calm meditation mood"
+    ]
+  },
+  "uploadPost": {
+    "apiKey": "YOUR_UPLOAD_POST_API_KEY",
+    "profile": "innerplay",
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "tiktokPublishMode": "draft"
+  },
+  "revenuecat": {
+    "enabled": false,
+    "v2SecretKey": "",
+    "projectId": ""
+  },
+  "posting": {
+    "schedule": [
+      "07:30",
+      "16:30",
+      "21:00"
+    ]
+  },
+  "repoFolder": "my-app"
+}

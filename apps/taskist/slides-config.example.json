@@ -1,0 +1,35 @@
+[
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [
+      { "text": "I stopped using a to-do list", "size": 88, "weight": "bold", "y": 860 },
+      { "text": "and my brain finally shut up", "size": 72, "weight": "normal", "y": 970 }
+    ]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [
+      { "text": "Every task app wanted me", "size": 72, "weight": "bold", "y": 880 },
+      { "text": "to organize before I could think", "size": 64, "weight": "normal", "y": 970 }
+    ]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [{ "text": "Drop the thought. Move on.", "size": 72, "weight": "bold", "y": 900 }]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [{ "text": "Ask later: what did I say about…", "size": 68, "weight": "bold", "y": 900 }]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [{ "text": "Share from Safari. One inbox.", "size": 64, "weight": "bold", "y": 900 }]
+  },
+  {
+    "imagePath": "./pinterest_images/example.jpg",
+    "lines": [
+      { "text": "Taskist — capture inbox", "size": 80, "weight": "bold", "y": 860 },
+      { "text": "Search Taskist on the App Store", "size": 52, "weight": "normal", "y": 960 }
+    ]
+  }
+]

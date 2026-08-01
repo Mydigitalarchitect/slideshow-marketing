@@ -1,0 +1,22 @@
+{
+  "app": "taskist",
+  "recencyDays": 28,
+  "sortOrder": ["Most recent", "Most liked"],
+  "tiktokTab": "Photo",
+  "queries": [
+    "productivity slideshow",
+    "brain dump app",
+    "to do list alternative",
+    "second brain notes",
+    "capture thoughts app",
+    "ADHD productivity tips slideshow"
+  ],
+  "pinterestQueries": [
+    "minimal desk aesthetic",
+    "productivity moody portrait",
+    "clean workspace dark",
+    "phone notes aesthetic",
+    "calm morning routine"
+  ],
+  "hashtagsToWatch": ["#productivity", "#slideshow", "#secondbrain", "#adhdproductivity"]
+}

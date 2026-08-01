@@ -1,0 +1,22 @@
+{
+  "app": "innerplay",
+  "recencyDays": 28,
+  "sortOrder": ["Most recent", "Most liked"],
+  "tiktokTab": "Photo",
+  "queries": [
+    "journaling habit slideshow",
+    "wellness morning routine",
+    "gratitude practice tips",
+    "mood tracking app",
+    "self reflection daily",
+    "mindfulness journal tips"
+  ],
+  "pinterestQueries": [
+    "wellness journal aesthetic",
+    "mindfulness morning light",
+    "gratitude cozy portrait",
+    "self reflection minimal",
+    "calm meditation mood"
+  ],
+  "hashtagsToWatch": ["#journaling", "#wellness", "#slideshow", "#gratitude"]
+}
